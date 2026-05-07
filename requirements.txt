@@ -1,0 +1,5 @@
+streamlit
+pdfplumber
+tavily-python
+pandas
+python-dotenv
